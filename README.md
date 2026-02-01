@@ -1,2 +1,1 @@
-# simstocks
-# simstocks
+mai rudransh hu
